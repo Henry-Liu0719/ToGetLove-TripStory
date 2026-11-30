@@ -1,0 +1,6 @@
+{
+  "name": "兔貢樂家庭旅遊冒險互動式故事書",
+  "description": "親子旅遊日記部落格，具備旅程選單切換、圖文專欄與互動關卡遊戲。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

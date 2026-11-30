@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html, body {
+  font-size: 18px;
+}
+
+/* Enforce minimum font size of 18px across all text elements */
+p, span, h1, h2, h3, h4, h5, h6, a, button, input, textarea, select, label, li, td, th, div {
+  font-size: max(18px, 1rem);
+}
+
+.text-xs,
+.text-sm,
+.text-\[7px\],
+.text-\[8px\],
+.text-\[9px\],
+.text-\[10px\],
+.text-\[11px\],
+.text-\[12px\],
+.text-\[13px\],
+.text-\[14px\],
+.text-\[15px\],
+.text-\[16px\],
+.text-\[17px\] {
+  font-size: 18px !important;
+}
